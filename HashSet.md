@@ -41,5 +41,43 @@ Set s = Collections.synchronizedSet(new HashSet(...));
 * HashSet h = new HashSet(int initialCapacity, float loadFactor);
 * HashSet h = new HashSet(Collection C);
 
+### Internal working of a HashSet
+
+All the classes of Set interface internally backed up by Map. HashSet uses HashMap for storing its object internally. You must be wondering that to enter a value in HashMap we need a key-value pair, but in HashSet we are passing only one value.
+
+Storage in HashMap
+Actually the value we insert in HashSet acts as key to the map Object and for its value java uses a constant variable. So in key-value pair all the keys will have same value.
+
+Implementation
+````
+private transient HashMap map;
+
+// Constructor - 1
+// All the constructors are internally creating HashMap Object.
+public HashSet()
+{
+    // Creating internally backing HashMap object
+    map = new HashMap();
+}
+
+// Constructor - 2
+public HashSet(int initialCapacity)
+{
+    // Creating internally backing HashMap object
+    map = new HashMap(initialCapacity);
+}
+public boolean add(E e)
+{
+   return map.put(e, PRESENT) == null;
+}
+public boolean remove(Object o)
+{
+  return map.remove(o) == PRESENT;
+}
+// Dummy value to associate with an Object in Map
+private static final Object PRESENT = new Object();
+````
+
+**Time Complexity of HashSet Operations:** The underlying data structure for HashSet is hashtable. So amortize (average or usual case) time complexity for add, remove and look-up (contains method) operation of HashSet takes O(1) time.
 Reference
 https://www.geeksforgeeks.org/hashset-in-java/
