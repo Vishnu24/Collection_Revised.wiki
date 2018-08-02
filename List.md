@@ -5,6 +5,8 @@
 
 ### ArrayList implementation inside Java
 In the ArrayList class in java, the following array is defined to store the elements of the ArrayList.
+* It ensure default capacity 10 only when you add first element in List.
+* If you are adding element on index which is more than the size it will throw j**ava.lang.IndexOutOfBoundsException**
 ````
 private transient Object[] elementData;
 ````
