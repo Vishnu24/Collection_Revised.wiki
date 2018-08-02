@@ -71,6 +71,9 @@ In case data needs to be read from the hard drive (which has greater latency tha
 ### Key Points :+1: 
 * According to Oracle docs , clone() method returns the shallow copy of the TreeSet instance.  In shallow copy , Both objects A and B shared the same memory location .
 * SortedSet is an interface while TreeSet is the class implementing it. As we know, in java, we can not create the objects of the interface. The class implementing the interface must fulfill the contract of interface, i.e , concrete class must implement all the methods present in the interface. TreeSet is such an implementation.
+* Its Mandatory to implement comparable else will get compilation error
+`java.lang.ClassCastException: <class> cannot be cast to java.lang.Comparable`
+* If You use Comparator preference is being given to **Comparator**.
 
 Refrences
 http://javahungry.blogspot.com/2015/10/how-treeset-works-internally-in-java-interview-questions.html
