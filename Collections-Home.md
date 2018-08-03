@@ -1,8 +1,11 @@
 Welcome to the Collection_Revised wiki!
 
+
+
 Refrences
 * https://www.journaldev.com/1260/collections-in-java-tutorial
 * [Collection Internal Working](http://www.java-redefined.com/2013/08/java-collections-internal-working.html)
+* http://javabypatel.blogspot.com/2015/10/what-is-load-factor-and-rehashing-in-hashmap.html
 
 ### LinkedHashSet
 * Non Duplicate
