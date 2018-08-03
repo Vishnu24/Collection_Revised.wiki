@@ -1,5 +1,4 @@
-# HashMap & ConcurrentHashMap
-
+# HashMap 
 # HashMap Working
 
 Hash**M**ap works on the principal of **hashing**
